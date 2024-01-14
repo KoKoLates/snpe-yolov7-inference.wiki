@@ -1,6 +1,6 @@
 According to the [SNPE C++ Tutorial - Build the Sample](https://developer.qualcomm.com/sites/default/files/docs/snpe/cplus_plus_tutorial.html), a basic Inference SDK should include the content shown in the diagram below
 
-(image)
+![image](https://github.com/KoKoLates/snpe-yolov7-inference/blob/main/images/inference.png)
 
 This section of content is consistent and transparent for all models and generally does not change with variations in the model. The encapsulation of this portion is found in [`SNPEPipeline.cpp`](https://github.com/KoKoLates/snpe-yolov7-inference/blob/main/src/SNPEPipeline.cpp).
 
@@ -28,7 +28,7 @@ if (zdl::SNPE::SNPEFactory::isRuntimeAvailable(zdl::DlSystem::Runtime_t::GPU)) {
 
 It calls the corresponding interface to check whether the current platform supports the runtime set by the user. The supported runtimes by SNPE are platform-specific, and the official documentation provides a list of runtimes supported by certain SOC models:
 
-(image)
+![image](https://github.com/KoKoLates/snpe-yolov7-inference/blob/main/images/runtime.png)
 
 The details of the runtime require an understanding of the datasheet for the platform's SOC in use, along with the necessary hardware and driver support. Typically, CPUs and GPUs (Adreno) can run successfully. Therefore, if it’s detects an unsupported runtime, it sets the runtime to `CPU`.
 
