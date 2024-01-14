@@ -4,7 +4,7 @@
 ### Documentation
 * [Model Conversion](https://github.com/KoKoLates/snpe-yolov7-inference/wiki/Model-Conversion)
 * [Inference](https://github.com/KoKoLates/snpe-yolov7-inference/wiki/Inference)
-* [YOLOv7 Encapsulation](https://github.com/KoKoLates/snpe-yolov7-inference/wiki/YOLOv7-Tiny-Encapsulation)
+* [Encapsulation](https://github.com/KoKoLates/snpe-yolov7-inference/wiki/YOLOv7-Tiny-Encapsulation)
 
 
 ### Reference
