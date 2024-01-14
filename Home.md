@@ -1,8 +1,9 @@
-The Snapdragon Neural Processing Engine (SNPE) is a Qualcomm Snapdragon software accelerated runtime for the execution of deep neural networks. Execute an arbitrarily deep neural network. Execute the network on the SnapdragonTM CPU, the AdrenoTM GPU or the HexagonTM DSP. Debug the network execution on x86 Ubuntu Linux. Convert Caffe, Caffe2, ONNXTM and TensorFlowTM models to a SNPE Deep Learning Container (DLC) file. Quantize DLC files to 8 bit fixed point for running on the Hexagon DSP. Debug and analyze the performance of the network with SNPE tools. Integrate a network into applications and other code via C++ or Java
+The Snapdragon Neural Processing Engine (SNPE) is a Qualcomm Snapdragon software accelerated runtime for the execution of deep neural networks. In the [`README`](https://github.com/KoKoLates/snpe-yolov7-inference/blob/main/README.md) of this repository, it has told how to use the inference algorithms and also the pipeline. In this wiki documentation, we are going to dive deeply. Once you get a pre-trained model (like `yolov7.onnx`) how to use it in the qualcomm snpe.
 
-* Getting Started
-* Model Conversion
-* Model Inference
+* [`Getting Started`](https://github.com/KoKoLates/snpe-yolov7-inference/wiki/Getting-Started)
+* [`Model Conversion`](https://github.com/KoKoLates/snpe-yolov7-inference/wiki/Model-Conversion)
+* [`Inference`](https://github.com/KoKoLates/snpe-yolov7-inference/wiki/Inference)
+* [`Encapsulation`](https://github.com/KoKoLates/snpe-yolov7-inference/wiki/YOLOv7-Encapsulation)
 
 ## References
 * [Qualcomm SNPE](https://developer.qualcomm.com/sites/default/files/docs/snpe/overview.html)
